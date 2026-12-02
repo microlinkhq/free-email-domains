@@ -2,6 +2,8 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### 1.16.22 (2026-12-02)
+
 ### 1.16.21 (2026-12-01)
 
 ### 1.16.20 (2026-11-30)
