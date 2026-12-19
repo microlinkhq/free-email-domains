@@ -74,6 +74,7 @@ export const ALLOWLIST = [
   'onmilwaukee.com',
   'pixeldrain.com',
   'planetout.com',
+  'poetic.com',
   'saudia.com',
   'space.com',
   'techspot.com',
